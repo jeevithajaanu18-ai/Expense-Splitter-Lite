@@ -1,0 +1,12 @@
+{
+  "name": "daily-github-projects",
+  "version": "1.0.0",
+  "description": "Root workspace for daily GitHub projects",
+  "scripts": {
+    "start": "npx live-server Expense-Splitter-Lite",
+    "dev": "npx live-server Expense-Splitter-Lite"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
